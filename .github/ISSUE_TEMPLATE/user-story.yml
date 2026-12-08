@@ -1,0 +1,21 @@
+name: User Story
+description: Ein Wunsch aus Sicht der Nutzer:innen
+type: Feature
+body:
+  - type: textarea
+    id: story
+    attributes:
+      label: User Story
+      value: Als ... möchte ich ..., damit ...
+    validations:
+      required: true
+  - type: textarea
+    id: kriterien
+    attributes:
+      label: Akzeptanzkriterien
+      value: |
+        - [ ]
+        - [ ]
+        - [ ]
+    validations:
+      required: true
