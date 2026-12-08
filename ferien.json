@@ -1,0 +1,17 @@
+[
+  { "name": "Herbstferien", "art": "Ferien", "start": "2026-10-27", "ende": "2026-10-31", "bundeslaender": ["alle"] },
+  { "name": "Allerheiligen", "art": "Feiertag", "start": "2026-11-01", "bundeslaender": ["alle"] },
+  { "name": "Mariä Empfängnis", "art": "Feiertag", "start": "2026-12-08", "bundeslaender": ["alle"] },
+  { "name": "Weihnachtsferien", "art": "Ferien", "start": "2026-12-24", "ende": "2027-01-06", "bundeslaender": ["alle"] },
+  { "name": "Semesterferien", "art": "Ferien", "start": "2027-02-01", "ende": "2027-02-06", "bundeslaender": ["Niederösterreich", "Wien"] },
+  { "name": "Semesterferien", "art": "Ferien", "start": "2027-02-08", "ende": "2027-02-13", "bundeslaender": ["Burgenland", "Kärnten", "Salzburg", "Tirol", "Vorarlberg"] },
+  { "name": "Semesterferien", "art": "Ferien", "start": "2027-02-15", "ende": "2027-02-20", "bundeslaender": ["Oberösterreich", "Steiermark"] },
+  { "name": "Osterferien", "art": "Ferien", "start": "2027-03-20", "ende": "2027-03-29", "bundeslaender": ["alle"] },
+  { "name": "Ostermontag", "art": "Feiertag", "start": "2027-03-29", "bundeslaender": ["alle"] },
+  { "name": "Staatsfeiertag", "art": "Feiertag", "start": "2027-05-01", "bundeslaender": ["alle"] },
+  { "name": "Christi Himmelfahrt", "art": "Feiertag", "start": "2027-05-06", "bundeslaender": ["alle"] },
+  { "name": "Pfingstmontag", "art": "Feiertag", "start": "2027-05-17", "bundeslaender": ["alle"] },
+  { "name": "Fronleichnam", "art": "Feiertag", "start": "2027-05-27", "bundeslaender": ["alle"] },
+  { "name": "Sommerferien", "art": "Ferien", "start": "2027-07-03", "ende": "2027-09-05", "bundeslaender": ["Burgenland", "Niederösterreich", "Wien"] },
+  { "name": "Sommerferien", "art": "Ferien", "start": "2027-07-10", "ende": "2027-09-12", "bundeslaender": ["Kärnten", "Oberösterreich", "Salzburg", "Steiermark", "Tirol", "Vorarlberg"] }
+]
