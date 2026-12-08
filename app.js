@@ -30,6 +30,14 @@ function zeitraum(termin) {
   return `${formatiereDatum(termin.start)} – ${formatiereDatum(termin.ende)}`;
 }
 
+// Vergleich ohne Groß-/Kleinschreibung: "SEMESTER" findet auch "Semesterferien".
+// Ein leerer Suchbegriff passt zu jedem Termin.
+function passtZurSuche(termin, suchbegriff) {
+  const name = termin.name.toLocaleLowerCase("de");
+  const begriff = suchbegriff.trim().toLocaleLowerCase("de");
+  return name.includes(begriff);
+}
+
 function giltFuer(termin, bundesland) {
   if (bundesland === "") return true;
   return termin.bundeslaender.includes("alle") || termin.bundeslaender.includes(bundesland);
